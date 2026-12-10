@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los mejores animales de Asturias</title>
+
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f3f5ef;
+            color: #29382e;
+            min-height: 100vh;
+            padding: 50px 20px;
+        }
+
+        /* Contenedor principal */
+        .contenedor {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+        }
+
+        /* Título */
+        h1 {
+            text-align: center;
+            color: #315b40;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        /* Descripción */
+        p {
+            text-align: center;
+            color: #788579;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Zona de introducción */
+        .zona-entrada {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        input {
+            flex: 1;
+            padding: 13px 15px;
+            border: 1px solid #dce4dc;
+            border-radius: 9px;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #527d5c;
+            box-shadow: 0 0 0 3px rgba(82, 125, 92, 0.12);
+        }
+
+        /* Botones */
+        button {
+            padding: 13px 22px;
+            border: none;
+            border-radius: 9px;
+            background: #477451;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #315b40;
+            transform: translateY(-2px);
+        }
+
+        .boton-eliminar {
+            background: #a85b50;
+            margin-bottom: 25px;
+        }
+
+        .boton-eliminar:hover {
+            background: #88443c;
+        }
+
+        /* Lista de animales */
+        ol {
+            padding-left: 35px;
+            margin-top: 10px;
+        }
+
+        li {
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f3f6f0;
+            border-left: 4px solid #63866a;
+            border-radius: 7px;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+
+        li:hover {
+            background: #e8efe5;
+            transform: translateX(4px);
+        }
+
+        /* Adaptación a móviles */
+        @media (max-width: 500px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .contenedor {
+                padding: 25px 18px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .zona-entrada {
+                flex-direction: column;
+            }
+
+            .zona-entrada button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🌿 Los mejores animales</h1>
+
+        <p>
+            Descubre los animales más vistos de Asturias
+            y crea tu propia lista de especies favoritas.
+        </p>
+
+        <div class="zona-entrada">
+            <input type="text" id="entradaAnimal"
+                   placeholder="Escribe el nombre de un animal...">
+
+            <button onclick="agregarAnimal()">Agregar</button>
+        </div>
+
+        <button class="boton-eliminar" onclick="eliminarAnimal()">
+            Eliminar
+        </button>
+
+        <ol id="listaAnimales">
+            <li>Oso</li>
+            <li>Jabalí</li>
+            <li>Vaca</li>
+        </ol>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
